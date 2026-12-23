@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=zeiterfassung
+Description=Zeiterfassung Boot-Splash mit eigenem Logo
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/zeiterfassung
+ScriptFile=zeiterfassung.script
